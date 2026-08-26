@@ -1,0 +1,5 @@
+openpyxl
+PyQt6
+tabulate
+python-dateutil
+pyinstaller
